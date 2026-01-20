@@ -15,8 +15,8 @@ class HomeComponent extends HTMLElement {
                 display: flex;
                  flex-wrap: wrap;
                 max-width: 100vw;
-                // overflow-x: auto;
-                max-height: 100vh;
+                overflow: auto;
+                //max-height: 100vh;
                 height: 400px
                 flex: 1;
                 justify-content: center;
