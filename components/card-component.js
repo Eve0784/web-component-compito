@@ -16,6 +16,7 @@ class CardComponent extends HTMLElement {
         const style = document.createElement('style');
         style.textContent = `
             .card {
+                background-color: white;
                 border: 1px solid #ccc;
                 border-radius: 8px;
                 padding: 16px;
@@ -27,6 +28,7 @@ class CardComponent extends HTMLElement {
                 flex-direction: column;
                 align-self: center;
                 align-items:center;
+                box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
                 
             }
             .card img {

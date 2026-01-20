@@ -13,13 +13,16 @@ class HomeComponent extends HTMLElement {
         style.textContent = `
             .card-container {
                 display: flex;
-                 flex-wrap: wrap;
+                flex-wrap: wrap;
                 max-width: 100vw;
                 overflow: auto;
                 //max-height: 100vh;
                 height: 400px
                 flex: 1;
                 justify-content: center;
+                gap:10px;
+                margin: 10px 0px 10px 0px;
+               
             }
         `;
         this.shadow.appendChild(style);
